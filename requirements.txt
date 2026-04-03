@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+rich
+click
+img2pdf
+pillow
